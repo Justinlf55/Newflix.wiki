@@ -1,6 +1,7 @@
 { entities : {
               movies: {
                        movie: {
+                               title: string,
                                genre: string,
                                year: string,
                                director: string,
@@ -9,6 +10,7 @@
                        },
               tvShows: {
                         tvShow: {
+                               title: string,
                                genre: string,
                                year: string,
                                director: string,
