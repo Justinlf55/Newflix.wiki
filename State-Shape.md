@@ -2,7 +2,7 @@
               movies: {},
               tvShows: {},
               actors: {}
-              }
+              },
   session  : {},
   errors   : {}
 }
