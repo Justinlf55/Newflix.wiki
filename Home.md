@@ -1,4 +1,4 @@
-# Welcome to the my FullStack Project - Netflix Clone!
+# Welcome to my FullStack Project - Netflix Clone!
 
 ### Please see links below for details:
 * [MVP List](https://github.com/Justinlf55/FullStack/wiki/MVP-List)
