@@ -6,6 +6,7 @@
 | email     | string | null: false, unique: true | no |
 | password_digest | string     |   null: false | no |
 | session_token | string | null: false, unique: true | yes |
+| timestamps | datetime | null: false | no |
 
 ## Movies
 
