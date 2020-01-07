@@ -1,6 +1,6 @@
 # HTML
 * GET / StaticPagesController#root
- * *root page of the entire app
+ * root page of the entire app
 # API 
 
 ## Users
