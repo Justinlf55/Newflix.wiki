@@ -4,3 +4,5 @@
 * [MVP List](https://github.com/Justinlf55/FullStack/wiki/MVP-List)
 * [Schema](https://github.com/Justinlf55/FullStack/wiki/Schema)
 * [Sample State](https://github.com/Justinlf55/FullStack/wiki/Sample-State)
+* [Backend Routes](https://github.com/Justinlf55/FullStack/wiki/Backend-Routes)
+* [Frontend Routes](https://github.com/Justinlf55/FullStack/wiki/Frontend-Routes)
