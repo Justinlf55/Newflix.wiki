@@ -38,6 +38,16 @@
 | name | string | null: false | yes |
 | timestamps | datetime | null: false | no |
 
+## Movies_Genre Table
+
+|   Col Name   | Data Type       |  Details | Add Index
+| ------------- |:-------------:| -----:| ------: |
+| id | integer | null: false | no|
+| movie_id | integer | null: false | no |
+| tvshow_id | integer | null: false | no |
+| timestamps | datetime | null: false | no |
+
+
  
 
 
