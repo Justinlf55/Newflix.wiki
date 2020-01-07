@@ -34,6 +34,36 @@
                            name: 'comedy'
                            }
                        }
+                       2: {
+                           id: 2,
+                           name: 'documentary'
+                           }
+                       }
+                       3: {
+                           id: 3,
+                           name: 'horror'
+                           }
+                       }
+                       4: {
+                           id: 4,
+                           name: 'thriller'
+                           }
+                       }
+                       5: {
+                           id: 5,
+                           name: 'mystery'
+                           }
+                       }
+                       6: {
+                           id: 6,
+                           name: 'action'
+                           }
+                       }
+                       7: {
+                           id: 7,
+                           name: 'sci-fi'
+                           }
+                       }
               },
   session  : {},
   errors   : {}
