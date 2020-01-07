@@ -18,7 +18,7 @@
 | year | integer    |  null: false  | 
 | timestamps | datetime | null: false | 
 
-## TV shows
+## TV shows (BONUS)
 
 |   Col Name   | Data Type       |  Details | 
 | ------------- |:-------------:| -----:| 
@@ -44,9 +44,19 @@
 | ------------- |:-------------:| -----:| 
 | id | integer | null: false | no|
 | movie_id | integer | null: false | 
+| genre_id | integer | null: false | 
+| timestamps | datetime | null: false | 
+
+## Watchlist Table
+
+|   Col Name   | Data Type       |  Details | 
+| ------------- |:-------------:| -----:| 
+| id | integer | null: false | no|
+| user_id | integer | null: false | 
+| movie_id | integer | null: false | 
 | timestamps | datetime | null: false | 
  
-## TVShow_Genre Table 
+## TVShow_Genre Table (BONUS)
 
 |   Col Name   | Data Type       |  Details | 
 | ------------- |:-------------:| -----:| 
