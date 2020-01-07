@@ -11,4 +11,6 @@
 5. Search
    * user can search by movie, movie title, tv show, tv show title year, genre, actor(s), director
    * 
+6. Genres
+7. MyList(CRUD)
   
