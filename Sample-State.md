@@ -1,3 +1,5 @@
+```javascript
+
 { entities : {
               movies: {
                        movie: {
@@ -25,6 +27,7 @@
   session  : {},
   errors   : {}
 }
+```
 
 
 
