@@ -65,7 +65,9 @@
                            }
                        }
               },
-  session  : {},
+  session  : {
+              currentUserId: 1
+              },
   errors   : {}
 }
 ```
