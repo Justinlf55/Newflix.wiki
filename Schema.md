@@ -1,51 +1,51 @@
 ## Users
 
-|   Col Name   | Data Type       |  Details | Add Index
-| ------------- |:-------------:| -----:| ------: |
+|   Col Name   | Data Type       |  Details | 
+| ------------- |:-------------:| -----:| 
 | id | integer | null: false | no|
-| email     | string | null: false, unique: true | no |
-| password_digest | string     |   null: false | no |
-| session_token | string | null: false, unique: true | yes |
-| timestamps | datetime | null: false | no |
+| email     | string | null: false, unique: true | 
+| password_digest | string     |   null: false | 
+| session_token | string | null: false, unique: true | 
+| timestamps | datetime | null: false | 
 
 ## Movies
 
-|   Col Name   | Data Type       |  Details | Add Index
-| ------------- |:-------------:| -----:| ------: |
+|   Col Name   | Data Type       |  Details | 
+| ------------- |:-------------:| -----:| 
 | id | integer | null: false | no|
-| title     | string | null: false | yes |
+| title     | string | null: false | 
 | rating | integer    |    | no |
-| year | integer    |  null: false  | no |
-| timestamps | datetime | null: false | no |
+| year | integer    |  null: false  | 
+| timestamps | datetime | null: false | 
 
 ## TV shows
 
-|   Col Name   | Data Type       |  Details | Add Index
-| ------------- |:-------------:| -----:| ------: |
-| id | integer | null: false | no|
-| title     | string | null: false | yes |
-| genre      | string      |   null: false | no |
-| director | string     |   null: false | no |
-| rating | integer    |    | no |
-| year | integer    |  null: false  | no |
-| timestamps | datetime | null: false | no |
+|   Col Name   | Data Type       |  Details | 
+| ------------- |:-------------:| -----:| 
+| id | integer | null: false | 
+| title     | string | null: false | 
+| genre      | string      |   null: false | 
+| director | string     |   null: false | 
+| rating | integer    |    | 
+| year | integer    |  null: false  | 
+| timestamps | datetime | null: false | 
 
 ## Genre Table
 
-|   Col Name   | Data Type       |  Details | Add Index
-| ------------- |:-------------:| -----:| ------: |
-| id | integer | null: false | no|
-| name | string | null: false | yes |
-| timestamps | datetime | null: false | no |
+|   Col Name   | Data Type       |  Details | 
+| ------------- |:-------------:| -----:| 
+| id | integer | null: false | 
+| name | string | null: false | 
+| timestamps | datetime | null: false | 
 
 ## Movies_Genre Table
 
-|   Col Name   | Data Type       |  Details | Add Index
-| ------------- |:-------------:| -----:| ------: |
+|   Col Name   | Data Type       |  Details | 
+| ------------- |:-------------:| -----:| 
 | id | integer | null: false | no|
-| movie_id | integer | null: false | no |
-| tvshow_id | integer | null: false | no |
-| timestamps | datetime | null: false | no |
+| movie_id | integer | null: false | 
+| tvshow_id | integer | null: false | 
+| timestamps | datetime | null: false | 
 
 
  
