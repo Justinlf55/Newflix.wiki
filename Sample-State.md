@@ -20,7 +20,8 @@
                            }
                        },
               tvShows: {
-                        tvShow: {
+                        1: {   
+                               id: 1,
                                title: 'South Park',
                                description: string,
                                year: string,
@@ -28,7 +29,10 @@
                                }
                         },
               genres: {
-                       name: string,
+                       1: {
+                           id: 1,
+                           name: 'comedy'
+                           }
                        }
               },
   session  : {},
