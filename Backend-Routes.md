@@ -1,18 +1,25 @@
+# HTML
+* GET / StaticPagesController#root
 # API 
 
 ## Users
-* api/users/ #create
-* api/users/:id #update
+* POST / api/users/ #create
+* PATCH / api/users/:id #update
 
 ## Session
-* api/session/ #create
-* api/session/ #destroy
+* POST / api/session/ #create
+* DELETE / api/session/ #destroy
 
 ## Movies
-* api/movies/:id #show
-* api/movies/ #index
+* GET / api/movies/:id #show
+* GET / api/movies/ #index
 
 ## TV Shows
-* api/tvshows/:id #show
-* api/tvshows/ #index
+* GET / api/tvshows/:id #show
+* GET / api/tvshows/ #index
+
+## Genres
+* GET / api/genres/:id #show
+* GET / api/genres/ #index
+
 
