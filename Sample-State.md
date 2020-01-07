@@ -68,7 +68,9 @@
   session  : {
               currentUserId: 1
               },
-  errors   : {}
+  errors   : {
+              login: ['Invalid credentials'],
+              }
 }
 ```
 
