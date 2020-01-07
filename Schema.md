@@ -44,10 +44,14 @@
 | ------------- |:-------------:| -----:| 
 | id | integer | null: false | no|
 | movie_id | integer | null: false | 
+| timestamps | datetime | null: false | 
+ 
+## TVShow_Genre Table 
+
+|   Col Name   | Data Type       |  Details | 
+| ------------- |:-------------:| -----:| 
+| id | integer | null: false | no|
 | tvshow_id | integer | null: false | 
 | timestamps | datetime | null: false | 
-
-
- 
 
 
