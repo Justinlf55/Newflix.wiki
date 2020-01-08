@@ -16,6 +16,7 @@
 | title     | string | null: false | 
 | rating | integer    |    | no |
 | year | integer    |  null: false  | 
+| image_url | string | null: false |
 | timestamps | datetime | null: false | 
 
 ## TV shows (BONUS)
